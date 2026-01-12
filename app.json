@@ -35,7 +35,9 @@
       ]
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+            "basePath": "/music-player"
+
     }
   }
 }
